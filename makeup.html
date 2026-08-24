@@ -1,0 +1,209 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makeup Services - Radhika_parlours</title>
+    <link rel="icon" href="images/pnglogo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.2/css/fontawesome.min.css" integrity="sha384-BY+fdrpOd3gfeRvTSMT+VUZmA728cfF9Z2G42xpaRkUGu2i3DyzpTURDo5A6CaLK" crossorigin="anonymous">
+    <style>
+        .service-header {
+            min-height: 50vh;
+            width: 100%;
+            background-image: linear-gradient(rgba(88, 93, 123, 0.7), rgba(74, 81, 105, 0.7)), url(images/background.jpg);
+            background-position: center;
+            background-size: cover;
+            position: relative;
+        }
+        .service-section {
+            width: 80%;
+            margin: auto;
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }
+        .service-content {
+            background: #fff3f3;
+            border-radius: 10px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-sizing: border-box;
+        }
+        .service-content h2 {
+            color: #f44336;
+            margin-bottom: 20px;
+            font-size: 28px;
+            text-align: center;
+        }
+        .service-content p {
+            color: #777;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        .services-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-top: 40px;
+            gap: 20px;
+        }
+        .service-item {
+            flex-basis: 30%;
+            background: #fff3f3;
+            border-radius: 10px;
+            padding: 15px;
+            box-sizing: border-box;
+            transition: 0.5s;
+            text-align: center;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+        .service-item:hover {
+            box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.2);
+            transform: translateY(-5px);
+        }
+        .service-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .service-item h3 {
+            color: #f44336;
+            margin-bottom: 10px;
+            font-size: 20px;
+            text-transform: capitalize;
+        }
+        .service-item p {
+            color: #777;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .return-btn {
+            display: inline-block;
+            text-decoration: none;
+            color: #fff;
+            border: 1px solid #f44336;
+            font-size: 16px;
+            padding: 12px 34px;
+            background: #f44336;
+            border-radius: 5px;
+            margin-top: 40px;
+            transition: 0.5s;
+            cursor: pointer;
+        }
+        .return-btn:hover {
+            background: #d32f2f;
+            border-color: #d32f2f;
+            transform: scale(1.05);
+        }
+        .return-btn-container {
+            text-align: center;
+            margin-top: 50px;
+        }
+        @media (max-width: 768px) {
+            .services-grid {
+                flex-direction: column;
+            }
+            .service-item {
+                flex-basis: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="service-header">
+        <nav>
+            <a href="index.html"><img src="images/pnglogo.png" height="150px" ></a>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="index.html#EXPERTISE">EXPERTISE</a></li>
+                    <li><a href="contact.html">CONTACTS</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="text-box"> 
+            <h1>Makeup Services</h1>
+            <p>Professional makeup artistry for every occasion</p>
+        </div>
+    </section>
+
+    <section class="service-section">
+        <div class="service-content">
+            <h2>Our Makeup Services</h2>
+            <p>Transform your look with our professional makeup services designed for every occasion. Our skilled makeup artists use premium cosmetics and the latest techniques to create stunning looks that enhance your natural beauty. Whether you need bridal makeup, party glamour, or a natural everyday look, we've got you covered.</p>
+            <p>We understand that makeup is a form of self-expression, and we work closely with you to create a look that reflects your personal style and makes you feel confident. From subtle and natural to bold and dramatic, our makeup artists are trained in various styles and trends to bring your vision to life.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-item">
+                <img src="makeup/bold makeup.jpeg" alt="Bold Makeup">
+                <h3>Bold Makeup</h3>
+                <p>Dramatic and striking makeup look that makes a statement with vibrant colors and bold features.</p>
+            </div>
+            <div class="service-item">
+                <img src="makeup/bridal makeup.jpeg" alt="Bridal Makeup">
+                <h3>Bridal Makeup</h3>
+                <p>Elegant and timeless bridal makeup that enhances your natural beauty on your special day.</p>
+            </div>
+            <div class="service-item">
+                <img src="makeup/natural makeup.jpeg" alt="Natural Makeup">
+                <h3>Natural Makeup</h3>
+                <p>Fresh and subtle makeup look that enhances your features while maintaining a natural appearance.</p>
+            </div>
+            <div class="service-item">
+                <img src="makeup/nude makeup.jpeg" alt="Nude Makeup">
+                <h3>Nude Makeup</h3>
+                <p>Soft and neutral tones for a classic, understated beauty look that never goes out of style.</p>
+            </div>
+            <div class="service-item">
+                <img src="makeup/party makeup.jpeg" alt="Party Makeup">
+                <h3>Party Makeup</h3>
+                <p>Glamorous and eye-catching makeup perfect for parties and special events.</p>
+            </div>
+            <div class="service-item">
+                <img src="makeup/smokey eye makeup.jpeg" alt="Smokey Eye Makeup">
+                <h3>Smokey Eye Makeup</h3>
+                <p>Classic smokey eye look with sultry, dramatic eyes that add depth and intensity.</p>
+            </div>
+        </div>
+
+        <div class="return-btn-container">
+            <a href="index.html" class="return-btn">← Return to Home</a>
+        </div>
+    </section>
+    <script>
+        // Page transition on link click
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href$=".html"], a[href*="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // Only apply transition to internal links
+                    if (this.href && !this.href.startsWith('mailto:') && !this.href.startsWith('tel:')) {
+                        const href = this.getAttribute('href');
+                        // Skip if it's just an anchor link on the same page
+                        if (href.startsWith('#')) {
+                            return;
+                        }
+                        
+                        e.preventDefault();
+                        document.body.classList.add('fade-out');
+                        
+                        setTimeout(() => {
+                            window.location.href = href;
+                        }, 300);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
